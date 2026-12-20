@@ -1516,7 +1516,7 @@ const FAQS = [
   ['Are kids welcome?', 'Only selected children are invited, including the little ones in our entourage. We kindly ask that other children stay home, so every guest can enjoy the celebration.'],
   ['Is there parking?', 'Free parking is available on a first-come, first-served basis. A member of our team will be there to assist you. Valet service will not be provided.'],
   ['Can I take photos during the ceremony?', "We're having an unplugged ceremony. Our photographer has it covered, together with selected members of our entourage who will serve as content creators and third-person photographers. Snap away at the reception, then add those photos from Snapshots. Only Nick and Rizelle receive them."],
-  ['When should I RSVP?', 'By December 20, 2026. Just like us back at the bottom of this page.'],
+  ['When should I RSVP?', 'By December 30, 2026. Just like us back at the bottom of this page.'],
 ]
 
 function Faq() {
@@ -1753,7 +1753,7 @@ function Reply() {
         <div className="rounded-[28px] bg-white p-6 shadow-[0_1px_2px_rgba(0,0,0,.06),0_8px_30px_rgba(0,0,0,.04)] md:p-10">
           <p className="text-[13px] font-medium text-mute">Your turn</p>
           <h2 className="mt-1.5 text-[34px] leading-[1.05] font-extrabold tracking-[-0.025em] md:text-[44px]">Like them back?</h2>
-          <p className="mt-2 text-[15px] text-mute">It's only a match when you reply. Kindly respond by December 20, 2026.</p>
+          <p className="mt-2 text-[15px] text-mute">It's only a match when you reply. Kindly respond by December 30, 2026.</p>
           {party && <p className="mt-3 text-[15px] font-medium">{party.seats} {party.seats === 1 ? 'seat is' : 'seats are'} saved for {party.label}.</p>}
           {party && !(rsvp && !editing) && <p className="mt-3 text-[15px] leading-relaxed text-mute">This link is reserved for you and your companions. Please do not forward it. Another reply on this link will replace yours.</p>}
 
